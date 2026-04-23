@@ -1,10 +1,3 @@
-# Snake Game
+# Hanoi Tower Solver
 
-A modern snake game with Arcade, Time Attack, and Puzzle modes.
-
-## Installation
-pip install -r requirements.txt
-
-## Running
-python main.py
-# snake
+An application to solve the Tower of Hanoi puzzle with user-specified tower levels.
